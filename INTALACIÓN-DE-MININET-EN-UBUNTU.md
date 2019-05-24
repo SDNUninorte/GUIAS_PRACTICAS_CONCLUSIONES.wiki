@@ -20,3 +20,5 @@ Aparecerán en la terminal todas las versiones disponibles de mininet, la últim
 Si no hay ningún problema la instalación debería ser exitosa, solo quedaría actualizar y abrir mininet con el comando "mn"
 
 * apt-get update
+
+Publicado por Luis Solís
