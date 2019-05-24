@@ -11,6 +11,8 @@ Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cu
 **Instalar mininet**
 
 * `sudo su`
+Recomiendo clonar la carpeta de mininet afuera de la carpeta de usuario para no tenerla revuelta con los archivos de la carpeta de usuario.
+* `cd ..`
 * `git clone git://github.com/mininet/mininet`
 * `cd mininet`
 * `git tag`
