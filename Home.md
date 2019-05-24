@@ -1,4 +1,4 @@
-Aquí encontrarán todo lo relacionado con las investigaciones del grupo SDN de la Universidad Del Norte dirigido por el profesor Jairo Cardona del Departamento de Ingeniería Eléctrica y Electrónica
+Aquí encontrarán todo lo relacionado con las investigaciones del grupo SDN de la Universidad Del Norte dirigido por el profesor Jairo Cardona del Departamento de Ingeniería Eléctrica y Electrónica.
 
 **Índice**
 
