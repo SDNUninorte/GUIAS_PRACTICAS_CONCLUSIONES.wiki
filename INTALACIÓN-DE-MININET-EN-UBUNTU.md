@@ -3,13 +3,15 @@ Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cu
 **Instalación de Net-tools**
 
 * `sudo su`
-* `apt-install net-toolsapt-get update`
+* `apt-install net-tools`
+* `apt-get update`
 
 **Instalar mininet**
 
 * `sudo su`
-* `git clone git://github.com/mininet/mininetcd `
-* `mininetgit tag`
+* `git clone git://github.com/mininet/mininet`
+* `cd mininet`
+* `git tag`
 
 Aparecerán en la terminal todas las versiones disponibles de mininet, la última versión y las versiones más antiguas me presentaron problemas durante la instalación por lo que aconsejo instalar la versión 2.3.0d5 con el siguiente comando, ya que me funcionó sin problemas en las versiones 18.04 y 19.04 de Ubuntu
 
@@ -17,7 +19,7 @@ Aparecerán en la terminal todas las versiones disponibles de mininet, la últim
 * `cd ..`
 * `mininet/util/install.sh`
 
-Si no hay ningún problema la instalación debería ser exitosa, solo quedaría actualizar y abrir mininet con el comando "mn"
+Si no hay ningún problema la instalación debería ser exitosa, solo quedaría actualizar y abrir mininet con el comando `sudo mn`
 
 * `apt-get update`
 
