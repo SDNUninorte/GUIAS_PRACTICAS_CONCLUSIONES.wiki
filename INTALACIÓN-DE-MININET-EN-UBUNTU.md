@@ -15,7 +15,7 @@ Aparecerán en la terminal todas las versiones disponibles de mininet, la últim
 
 * `git checkout -b 2.3.0d5 2.3.0d5`
 * `cd ..`
-* m`ininet/util/install.sh`
+* `mininet/util/install.sh`
 
 Si no hay ningún problema la instalación debería ser exitosa, solo quedaría actualizar y abrir mininet con el comando "mn"
 
