@@ -3,7 +3,7 @@ Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cu
 **Instalación de Net-tools**
 
 * `sudo su`
-* `apt-install net-tools`
+* `apt-get install net-tools`
 * `apt-get update`
 
 **Instalar mininet**
