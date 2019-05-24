@@ -21,4 +21,4 @@ Si no hay ningún problema la instalación debería ser exitosa, solo quedaría 
 
 * apt-get update
 
-`Publicado por Luis Solís`
+> Publicado por Luis Solís
