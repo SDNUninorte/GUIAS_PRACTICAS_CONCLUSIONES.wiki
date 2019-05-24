@@ -1,4 +1,4 @@
-Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cual es un paquete que contiene una colección de programas que permiten el control de redes en Linux. También hay que tener Git para clonar el repositorio de Github
+Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cual es un paquete que contiene una colección de programas que permiten el control de redes en Linux. Hay que tener instalado Git para clonar el repositorio de Github y hacer la instalación de mininet
 
 **Instalación de Net-tools y Git**
 
