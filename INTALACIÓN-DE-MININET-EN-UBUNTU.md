@@ -1,11 +1,11 @@
 Para usar mininet lo único que se requiere es tener instalado "Net-tools" el cual es un paquete que contiene una colección de programas que permiten el control de redes en linux.
 
-Instalación de Net-tools
+**Instalación de Net-tools**
 
 * sudo su
 * apt-install net-toolsapt-get update
 
-Instalar mininet
+**Instalar mininet**
 
 * sudo su
 * git clone git://github.com/mininet/mininetcd 
@@ -21,4 +21,4 @@ Si no hay ningún problema la instalación debería ser exitosa, solo quedaría 
 
 * apt-get update
 
-Publicado por Luis Solís
+`Publicado por Luis Solís`
