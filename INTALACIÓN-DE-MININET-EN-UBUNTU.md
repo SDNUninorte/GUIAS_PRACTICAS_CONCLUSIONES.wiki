@@ -29,17 +29,17 @@ Si no hay ningún problema la instalación debería ser exitosa, solo quedaría 
 
 Una vez que lo intenté instalar en otro equipo me apareció el siguiente error al intentar correr el comando  `mn`:
 
-`*** Creating network`.
-`*** Adding controller`
-`*** Adding hosts:`
-`h1 h2 `
-`*** Adding switches:`
-`ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)`
-``ovs-vsctl exited with code 1``
-`*** Error connecting to ovs-db with ovs-vsctl`
-``Make sure that Open vSwitch is installed, that ovsdb-server is running, and that``
-``"ovs-vsctl show" works correctly.``
-`You may wish to try "service openvswitch-switch start".`
+* `*** Creating network`
+* `*** Adding controller`
+* `*** Adding hosts:`
+* `h1 h2 `
+* `*** Adding switches:`
+* `ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)`
+* ``ovs-vsctl exited with code 1``
+* `*** Error connecting to ovs-db with ovs-vsctl`
+* ``Make sure that Open vSwitch is installed, that ovsdb-server is running, and that``
+* ``"ovs-vsctl show" works correctly.``
+* `You may wish to try "service openvswitch-switch start".`
 
 Lo solucioné inicializando el Open Virtual Switch con el siguiente comando:
 
