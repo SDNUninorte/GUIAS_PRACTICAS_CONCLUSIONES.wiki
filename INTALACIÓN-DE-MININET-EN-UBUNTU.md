@@ -29,7 +29,7 @@ Si no hay ningún problema la instalación debería ser exitosa, solo quedaría 
 
 Una vez que lo intenté instalar en otro equipo me apareció el siguiente error al intentar correr el comando  `mn`:
 
-`*** Creating network`
+`*** Creating network`.
 `*** Adding controller`
 `*** Adding hosts:`
 `h1 h2 `
